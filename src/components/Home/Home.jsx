@@ -15,13 +15,13 @@ function Home() {
         <Container className="home-content">
           <Row>
             <Col md={7} className="home-header">
-              <p className="eyebrow">Software engineer</p>
-              <h1 className="heading">
+              <p className="eyebrow">Amazon Web Services (AWS)</p>
+              <p className="heading">
                 Hi There!{" "}
                 <span className="wave" role="img" aria-label="Waving hand">
                   👋🏻
                 </span>
-              </h1>
+              </p>
 
               <h1 className="heading-name">
                 I'M
@@ -32,7 +32,7 @@ function Home() {
                 <Type />
               </div>
               <p className="hero-summary">
-                Building dependable, cloud-native software and thoughtful digital experiences.
+                I work with Java and AWS to build and support backend services.
               </p>
               <div className="hero-actions">
                 <Link to="/project" className="hero-button hero-button-primary">
@@ -47,7 +47,7 @@ function Home() {
             <Col md={5} className="hero-art">
               <img
                 src={homeLogo}
-                alt="home pic"
+                alt=""
                 className="img-fluid"
                 style={{ maxHeight: "450px" }}
               />

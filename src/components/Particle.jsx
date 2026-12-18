@@ -6,6 +6,7 @@ function Particle() {
   const [init, setInit] = useState(false);
 
   useEffect(() => {
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
     initParticlesEngine(async (engine) => {
       await loadSlim(engine);
     }).then(() => {

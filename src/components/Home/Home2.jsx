@@ -16,11 +16,11 @@ function Home2() {
         <Row>
           <Col md={8} className="home-about-description">
             <p className="eyebrow">A little more about me</p>
-            <h1 className="home-about-title">
+            <h2 className="home-about-title">
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
-            </h1>
+            </h2>
             <p className="home-about-body">
-            I’m a passionate developer with experience across full-stack development, cloud technologies, and modern software practices. I enjoy learning and building scalable solutions that solve real-world problems
+            I’m a software engineer based in Austin, Texas. At AWS, I work on backend services, automate deployments, and help troubleshoot production issues.
               <br />
               <br />I’m proficient in languages like <i><b className="purple">Java, JavaScript, Python, and C++</b></i>  &nbsp; and I'm always exploring new tools and technologies.
               <br />
@@ -48,7 +48,7 @@ function Home2() {
         </Row>
         <Row>
           <Col md={12} className="home-about-social">
-            <h1>FIND ME ON</h1>
+            <h2>FIND ME ON</h2>
             <p>
               Feel free to <span className="purple">connect </span>with me
             </p>

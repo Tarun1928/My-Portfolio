@@ -2,15 +2,15 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
-import scbds from "../../Assets/Projects/scbds.png";
-import shwa from "../../Assets/Projects/shwa.png";
-import aad from "../../Assets/Projects/aad.png";
-import ems from "../../Assets/Projects/ems.png";
-import ccml from "../../Assets/Projects/ccml.png";
-import c4 from "../../Assets/Projects/c4.png";
-import maze from "../../Assets/Projects/maze.png";
-import vacuum from "../../Assets/Projects/vacuum.png";
-import nqueen from "../../Assets/Projects/nqueen.png";
+import scbds from "../../Assets/Projects/scbds.webp";
+import shwa from "../../Assets/Projects/shwa.webp";
+import aad from "../../Assets/Projects/aad.webp";
+import ems from "../../Assets/Projects/ems.webp";
+import ccml from "../../Assets/Projects/ccml.webp";
+import c4 from "../../Assets/Projects/c4.webp";
+import maze from "../../Assets/Projects/maze.webp";
+import vacuum from "../../Assets/Projects/vacuum.webp";
+import nqueen from "../../Assets/Projects/nqueen.webp";
 
 function Projects() {
   return (

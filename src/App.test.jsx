@@ -42,3 +42,17 @@ test("all home page links have accessible names and new tabs suppress the referr
     }
   }
 });
+
+test("highlights AWS experience and provides a skip link", () => {
+  render(<App />);
+  expect(screen.getByText("Amazon Web Services (AWS)")).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: "Skip to content" })).toHaveAttribute("href", "#main-content");
+  expect(document.title).toContain("AWS");
+});
+
+test("sets the title for a direct project route", async () => {
+  window.history.replaceState({}, "", "/project");
+  render(<App />);
+  expect(await screen.findByRole("heading", { name: /my recent works/i })).toBeInTheDocument();
+  expect(document.title).toBe("Projects | Tarun Konagalla");
+});
