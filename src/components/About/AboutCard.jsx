@@ -11,7 +11,7 @@ function AboutCard() {
             Hi everyone! I'm <span className="purple">Tarun Konagalla</span> from
             <span className="purple"> Austin, Texas</span>.
             <br />
-            I'm currently working at Amazon as a Software Development Engineer.
+            I'm currently a Software Development Engineer at Amazon Web Services (AWS).
             <br />
             <br />
             Beyond coding, here are a few things I genuinely enjoy:
